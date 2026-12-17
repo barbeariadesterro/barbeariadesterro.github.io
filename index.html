@@ -93,6 +93,27 @@
   .kids .btn{margin-top:14px}
   @media(max-width:860px){.kids .grid{grid-template-columns:1fr;gap:36px}.kids .photo{order:-1;aspect-ratio:4/5}}
 
+  /* servicos */
+  .services{background:var(--black)}
+  .services .head{max-width:640px;margin-bottom:40px}
+  .services .head p{color:var(--muted)}
+  .menu{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 56px}
+  .menu h3{font-family:Oswald,sans-serif;text-transform:uppercase;font-weight:500;letter-spacing:.14em;font-size:.95rem;color:var(--gold);margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  .item{display:flex;align-items:baseline;gap:10px;padding:9px 0}
+  .item .n{font-weight:500}
+  .item small{display:block;color:var(--muted);font-size:.82rem;font-weight:400}
+  .item .dots{flex:1;border-bottom:1px dotted rgba(255,255,255,.25);transform:translateY(-4px)}
+  .item .p{font-family:Oswald,sans-serif;font-size:1.05rem;letter-spacing:.04em;white-space:nowrap}
+  .services .note{color:var(--muted);font-size:.82rem;margin-top:30px}
+  .services .btn{margin-top:22px}
+  @media(max-width:860px){.menu{grid-template-columns:1fr}}
+
+  /* horario */
+  .hours{list-style:none;margin:4px 0 24px;display:grid;gap:6px;max-width:320px}
+  .hours li{display:flex;justify-content:space-between;color:var(--muted);border-bottom:1px solid rgba(255,255,255,.08);padding-bottom:6px}
+  .hours li b{color:#fff;font-weight:500}
+  .addr{color:#fff;margin-bottom:18px}
+
   /* agende (cream) */
   .book{background:var(--cream);color:var(--ink)}
   .book .head{text-align:center;max-width:640px;margin:0 auto 46px}
@@ -143,6 +164,7 @@
     <a class="brand" href="#inicio"><svg class="logo-svg" viewBox="0 0 1600 338" role="img" aria-label="Desterro Barber Shop"><use href="#logo"/></svg></a>
     <nav>
       <a href="#sobre">A barbearia</a>
+      <a href="#servicos">Serviços</a>
       <a href="#infantil">Infantil</a>
       <a href="#agende">Agende</a>
       <a href="#onde">Onde estamos</a>
@@ -171,14 +193,27 @@
     <div>
       <span class="eyebrow">A barbearia</span>
       <h2>Ofício de barbeiro,<br>feito com cuidado</h2>
-      <p>A Barbearia Desterro fica no Balneário do Estreito, em Florianópolis. Aqui o corte e a barba são feitos sem pressa, por uma equipe de barbeiros que conhece o ofício.</p>
-      <p>Escolha o seu barbeiro, marque o horário pelo celular e chegue só na hora.</p>
+      <p>Somos uma barbearia pensada pra encaixar na sua rotina. Fácil de chegar, fácil de agendar, porque cuidar do visual não precisa ser complicado.</p>
+      <p>Corte e barba no Balneário do Estreito, em Florianópolis. Agende pelo celular ou venha direto.</p>
       <div class="facts">
         <div><b>Cabelo</b><small>Cortes</small></div>
         <div><b>Barba</b><small>Acabamento</small></div>
         <div><b>Online</b><small>Agendamento</small></div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="services" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Serviços</span>
+      <h2>Serviços e valores</h2>
+      <p>Escolha o serviço e agende online, ou venha direto.</p>
+    </div>
+    <div class="menu"><div><h3>Cabelo</h3><div class="item"><span class="n">Corte degradê<small>Com degradê, zero ou navalhado</small></span><span class="dots"></span><span class="p">R$ 48</span></div><div class="item"><span class="n">Corte social<small>Tradicional, sem degradê</small></span><span class="dots"></span><span class="p">R$ 48</span></div><div class="item"><span class="n">Corte social na tesoura</span><span class="dots"></span><span class="p">R$ 48</span></div><div class="item"><span class="n">Corte máquina simples<small>Sem degradê, até dois pentes</small></span><span class="dots"></span><span class="p">R$ 35</span></div><div class="item"><span class="n">Corte infantil</span><span class="dots"></span><span class="p">R$ 48</span></div></div><div><h3>Barba</h3><div class="item"><span class="n">Barba<small>Navalha e toalha quente</small></span><span class="dots"></span><span class="p">R$ 43</span></div><div class="item"><span class="n">Barba raspada na máquina</span><span class="dots"></span><span class="p">R$ 12</span></div></div><div><h3>Combos</h3><div class="item"><span class="n">Cabelo + barba</span><span class="dots"></span><span class="p">R$ 82</span></div><div class="item"><span class="n">Corte + barba + sobrancelha</span><span class="dots"></span><span class="p">R$ 87</span></div></div><div><h3>Extras</h3><div class="item"><span class="n">Sobrancelha na navalha</span><span class="dots"></span><span class="p">R$ 20</span></div><div class="item"><span class="n">Pezinho / contorno<small>Acabamento na nuca e laterais</small></span><span class="dots"></span><span class="p">R$ 15</span></div><div class="item"><span class="n">Depilação nariz ou orelha<small>Cera quente, cada</small></span><span class="dots"></span><span class="p">R$ 15</span></div><div class="item"><span class="n">Combo depilação nariz e orelha<small>Cera quente</small></span><span class="dots"></span><span class="p">R$ 25</span></div></div><div><h3>Coloração</h3><div class="item"><span class="n">Luzes</span><span class="dots"></span><span class="p">R$ 180</span></div><div class="item"><span class="n">Platinado</span><span class="dots"></span><span class="p">R$ 200</span></div></div></div>
+    <p class="note">Valores de dezembro de 2026. Confira sempre o valor atualizado na hora de agendar.</p>
+    <a class="btn btn-gold" href="https://desterrobarbershop.belasis.app/" target="_blank" rel="noopener">Agendar agora →</a>
   </div>
 </section>
 
@@ -226,7 +261,12 @@
     <div class="box">
       <div class="info">
         <div class="place">Balneário do Estreito</div>
-        <p>Florianópolis, SC. Toque no botão para abrir a localização da barbearia no Google Maps e traçar sua rota.</p>
+        <p class="addr">Av. Santa Catarina, 1313 · Balneário do Estreito, Florianópolis, SC</p>
+        <ul class="hours">
+          <li><b>Segunda a sexta</b><span>9h às 19h</span></li>
+          <li><b>Sábado</b><span>9h às 17h</span></li>
+          <li><b>Domingo</b><span>Fechado</span></li>
+        </ul>
         <a class="btn btn-gold" href="https://maps.app.goo.gl/DNVkkJxnS6DVq5vo8" target="_blank" rel="noopener">Abrir no Google Maps →</a>
       </div>
       <div class="visual"><div class="crop"><img src="Design%20sem%20nome.jpg" alt="Barbeiros trabalhando na Barbearia Desterro"></div></div>
